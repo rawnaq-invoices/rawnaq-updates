@@ -1,1 +1,10 @@
-{"apkUrl": "https://raw.githubusercontent.com/rawnaq-invoices/rawnaq-updates/main/Rawnaq-Invoices.apk", "app": "rawnaq-invoices", "notes": "التحديثات بقت توصل تلقائيًا لكل الموبايلات من GitHub. ثبّت الإصدار ده مرة واحدة فوق النسخة الحالية من غير ما تحذف البرنامج، وبعدها أي تحديث جديد هيوصلك لوحده.", "releasedAt": "2026-12-23", "sha256": "dc7fd6ad74a85d71af41eabad36d837039ad10cdf0383ed9e1d028660d5c72b6", "size": 964196, "versionCode": 27, "versionName": "1.26"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/rawnaq-invoices/rawnaq-updates/main/Rawnaq-Invoices.apk",
+  "app": "rawnaq-invoices",
+  "notes": "أضفنا حافظة سجاد 2×3 بـ70 جنيه وحافظة سجاد أقل من 2×3 بـ50 جنيه كأصناف جاهزة في الفواتير.",
+  "releasedAt": "2026-12-24",
+  "sha256": "9fa717f7e23afb12742825e63165d790b473f336e9c4cdf5f4ca40cca81cce93",
+  "size": 964196,
+  "versionCode": 28,
+  "versionName": "1.27"
+}
