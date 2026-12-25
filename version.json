@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/rawnaq-invoices/rawnaq-updates/main/Rawnaq-Invoices.apk",
   "app": "rawnaq-invoices",
-  "notes": "حاسبة السجاد في الفاتورة: كل سجادة بسطرها، اكتب الطول × العرض يتحسب عدد الأمتار والسعر، والمقاس والأمتار والسعر ظاهرين في فاتورة العميل وطباعتها.",
+  "notes": "حاسبة الطول × العرض للحافظات وكل صنف بالمتر زي السجاد، وخدمتان جاهزتان: غسيل موتوسيكل 40 جنيه وغسيل تروسيكل 60 جنيه، والأسعار قابلة للتعديل في الإعدادات والفاتورة.",
   "releasedAt": "2026-12-25",
-  "sha256": "b00ece858f074a04362c47232f0ed319911744c0dbe05bc626e04ba52b253206",
+  "sha256": "7dc0170bcd8ffa70d579b37ab9a78f1e674f1b08dd4e79f19e1d2d59121b4745",
   "size": 964196,
-  "versionCode": 29,
-  "versionName": "1.28"
+  "versionCode": 30,
+  "versionName": "1.29"
 }
