@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/rawnaq-invoices/rawnaq-updates/main/Rawnaq-Invoices.apk",
   "app": "rawnaq-invoices",
-  "notes": "أضفنا حافظة سجاد 2×3 بـ70 جنيه وحافظة سجاد أقل من 2×3 بـ50 جنيه كأصناف جاهزة في الفواتير.",
-  "releasedAt": "2026-12-24",
-  "sha256": "9fa717f7e23afb12742825e63165d790b473f336e9c4cdf5f4ca40cca81cce93",
+  "notes": "حاسبة السجاد في الفاتورة: كل سجادة بسطرها، اكتب الطول × العرض يتحسب عدد الأمتار والسعر، والمقاس والأمتار والسعر ظاهرين في فاتورة العميل وطباعتها.",
+  "releasedAt": "2026-12-25",
+  "sha256": "b00ece858f074a04362c47232f0ed319911744c0dbe05bc626e04ba52b253206",
   "size": 964196,
-  "versionCode": 28,
-  "versionName": "1.27"
+  "versionCode": 29,
+  "versionName": "1.28"
 }
