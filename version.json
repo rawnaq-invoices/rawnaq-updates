@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/rawnaq-invoices/rawnaq-updates/main/Rawnaq-Invoices.apk",
   "app": "rawnaq-invoices",
-  "notes": "حاسبة الطول × العرض للحافظات وكل صنف بالمتر زي السجاد، وخدمتان جاهزتان: غسيل موتوسيكل 40 جنيه وغسيل تروسيكل 60 جنيه، والأسعار قابلة للتعديل في الإعدادات والفاتورة.",
+  "notes": "البطانية بقت 70 جنيه في البرنامج وصفحة طلب الغسيل وكل مكان، والسعر قابل للتعديل في الإعدادات والفاتورة.",
   "releasedAt": "2026-12-25",
-  "sha256": "7dc0170bcd8ffa70d579b37ab9a78f1e674f1b08dd4e79f19e1d2d59121b4745",
+  "sha256": "7a44ff4652b7a51944a7e4c99e1c2f5e0ba27fab608facf07732666032af7dec",
   "size": 964196,
-  "versionCode": 30,
-  "versionName": "1.29"
+  "versionCode": 31,
+  "versionName": "1.30"
 }
